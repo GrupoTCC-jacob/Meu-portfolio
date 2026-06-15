@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Felipe</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5f5f5;
+        }
+
+        .hero {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .carousel-item {
+            height: 550px;
+            background: #000;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            cursor: pointer;
+            transition: .4s;
+        }
+
+        .carousel-item img:hover {
+            transform: scale(1.03);
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, .7);
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 8%;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width:768px) {
+            .carousel-item {
+                height: 300px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Meu Portfólio
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portifolio.html">
+                            Projetos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1 class="display-4 fw-bold">
+                Meu Portfólio
+            </h1>
+
+            <p class="lead">
+                Projetos desenvolvidos em HTML, CSS, JavaScript, Java e Banco de Dados.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CARROSSEL -->
+
+    <div class="container mb-5">
+
+        <h2 class="text-center mb-4">
+            Meus Projetos
+        </h2>
+
+        <div id="portfolioCarousel" class="carousel slide carousel-fade shadow-lg" data-bs-ride="carousel"
+            data-bs-interval="3000">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="5"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="6"></button>
+                <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="7"></button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- PROJETO 1 -->
+
+                <div class="carousel-item active">
+
+                    <img src="Captura-de-tela-2026-04-06-092642.png" alt="Cubo de Imagens" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="cubo de imagens" data-img="Captura-de-tela-2026-04-06-092642.png"
+                        data-desc="Projeto HTML e CSS totalmente responsivo.">
+
+                    <div class="carousel-caption">
+                        <h5>Cubo de Imagens</h5>
+                        <p>Projeto HTML e CSS responsivo.</p>
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 2 -->
+
+                <div class="carousel-item">
+
+                    <img src="Captura-de-tela-2026-04-27-161803.png" alt="Tratamento de Imagem" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Tratamento de Imagem" data-img="Captura-de-tela-2026-04-27-161803.png"
+                        data-desc="Projeto para aprender a tratar imagens usando JavaScript.">
+
+                    <div class="carousel-caption">
+                        <h5>Tratamento de Imagem</h5>
+                        <p>Projeto utilizando JavaScript.</p>
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 3 -->
+
+                <div class="carousel-item">
+
+                    <img src="Captura-de-tela-2026-05-04-160408.png" alt="Pokemon" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="layout de bootstrap" data-img="Captura-de-tela-2026-05-04-160408.png" data-desc="Projeto para aprender layout em bootstrap">
+
+                    <div class="carousel-caption">
+                        <h5>layout de bootstrap</h5>
+                        <p>Projeto para aprender layout em bootstrap</p>
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 4 -->
+
+                <div class="carousel-item">
+
+                    <img src="Captura-de-tela-2026-05-11-131130.png" alt="Banco" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Reatividade projeto" data-img="Captura-de-tela-2026-05-11-131130.png"
+                        data-desc="Projeto para aprener reatividade.">
+
+                    <div class="carousel-caption">
+                        <h5>Reatividade projeto</h5>
+                        <p>Projeto para aprener reatividade.</p>
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 5 -->
+
+                <div class="carousel-item">
+
+                    <img src="ProjetoJavaFinal.png" alt="Java" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Projeto Java" data-img="ProjetoJavaFinal.png"
+                        data-desc="Sistema completo desenvolvido em Java.">
+
+                    <div class="carousel-caption">
+                        <h5>Projeto Java</h5>
+                        <p>Projeto final da disciplina.</p>
+                    </div>
+
+                </div>
+
+                <!-- PROJETO 6 -->
+               
+                <div class="carousel-item">
+
+                    <img src="componentesBootstrap.png"
+                        alt="Projeto"
+
+                        data-bs-toggle="modal"
+                        data-bs-target="#projectModal"
+
+                        data-title="Componentes Bootstrap"
+
+                        data-img="componentesBootstrap.png"
+
+                        data-desc="Projeto Bootstrap inicio do site.">
+
+                    <div class="carousel-caption">
+                        <h5>Componentes Bootstrap</h5>
+                    </div>
+
+                </div> 
+
+                <!-- PROJETO 7 -->
+
+                 <div class="carousel-item">
+
+                    <img src="Captura de tela 2026-06-08 131418.png"
+                        alt="Projeto"
+
+                        data-bs-toggle="modal"
+                        data-bs-target="#projectModal"
+
+                        data-title="Projeto Visual"
+
+                        data-img="Captura de tela 2026-06-08 131418.png"
+
+                        data-desc="Segunda apresentação visual.">
+
+                    <div class="carousel-caption">
+                        <h5>Projeto Visual </h5>
+                    </div>
+
+                </div> 
+
+                <!-- PROJETO 8 -->
+
+                <div class="carousel-item">
+
+                    <img src="componetes2.png" alt="Bootstrap" data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Componentes Bootstrap" data-img="componetes2.png"
+                        data-desc="Exemplo de interface usando Bootstrap.">
+
+                    <div class="carousel-caption">
+                        <h5>Bootstrap UI</h5>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel"
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel"
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MODAL -->
+
+    <div class="modal fade" id="projectModal">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header bg-dark text-white">
+
+                    <h5 class="modal-title" id="projectModalLabel"></h5>
+
+                    <button class="btn-close btn-close-white" data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <img id="projectModalImage" class="img-fluid rounded mb-3">
+
+                    <p id="projectModalDescription"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h5>Felipe</h5>
+
+        <p>
+            Desenvolvedor Front-End • HTML • CSS • Bootstrap • Java
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        const modal = document.getElementById('projectModal');
+
+        modal.addEventListener('show.bs.modal', function (event) {
+
+            const image = event.relatedTarget;
+
+            document.getElementById('projectModalLabel').textContent =
+                image.getAttribute('data-title');
+
+            document.getElementById('projectModalImage').src =
+                image.getAttribute('data-img');
+
+            document.getElementById('projectModalDescription').textContent =
+                image.getAttribute('data-desc');
+
+        });
+
+    </script>
+
+</body>
+
+</html>
